@@ -46,3 +46,4 @@ bin/
 /.idea/
 /run/
 .claude/settings.local.json
+versions/*/run
